@@ -1,0 +1,13 @@
+# PostAPISignInEmailResponseBody
+
+Session response when idToken is provided
+
+
+## Fields
+
+| Field                                                                                         | Type                                                                                          | Required                                                                                      | Description                                                                                   |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `Redirect`                                                                                    | *bool*                                                                                        | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `Token`                                                                                       | *string*                                                                                      | :heavy_check_mark:                                                                            | Session token                                                                                 |
+| `URL`                                                                                         | *any*                                                                                         | :heavy_minus_sign:                                                                            | N/A                                                                                           |
+| `User`                                                                                        | [operations.PostAPISignInEmailUser](../../../pkg/models/operations/postapisigninemailuser.md) | :heavy_check_mark:                                                                            | N/A                                                                                           |

@@ -1,0 +1,13 @@
+# PostAPISignUpEmailRequestBody
+
+
+## Fields
+
+| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| `Name`                                                                   | *string*                                                                 | :heavy_check_mark:                                                       | The name of the user                                                     |
+| `Email`                                                                  | *string*                                                                 | :heavy_check_mark:                                                       | The email of the user                                                    |
+| `Password`                                                               | *string*                                                                 | :heavy_check_mark:                                                       | The password of the user                                                 |
+| `Image`                                                                  | **string*                                                                | :heavy_minus_sign:                                                       | The profile image URL of the user                                        |
+| `CallbackURL`                                                            | **string*                                                                | :heavy_minus_sign:                                                       | The URL to use for email verification callback                           |
+| `RememberMe`                                                             | **bool*                                                                  | :heavy_minus_sign:                                                       | If this is false, the session will not be remembered. Default is `true`. |

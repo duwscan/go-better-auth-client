@@ -1,0 +1,173 @@
+overlay: 1.0.0
+info:
+  title: CodeSamples overlay for go target
+  version: 0.0.0
+actions:
+  - target: $["paths"]["/api/account-info"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/account-info"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIAccountInfo(ctx, operations.PostAPIAccountInfoRequestBody{\n        AccountID: \"<id>\",\n    }, operations.PostAPIAccountInfoSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/change-email"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/change-email"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIChangeEmail(ctx, operations.PostAPIChangeEmailRequestBody{\n        NewEmail: \"<value>\",\n    }, operations.PostAPIChangeEmailSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/change-password"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/change-password"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIChangePassword(ctx, operations.PostAPIChangePasswordRequestBody{\n        NewPassword: \"<value>\",\n        CurrentPassword: \"<value>\",\n    }, operations.PostAPIChangePasswordSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/delete-user"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/delete-user"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIDeleteUser(ctx, operations.PostAPIDeleteUserRequestBody{}, operations.PostAPIDeleteUserSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/delete-user/callback"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/delete-user/callback"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIDeleteUserCallback(ctx, operations.GetAPIDeleteUserCallbackSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, nil, nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/error"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/error"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIError(ctx, operations.GetAPIErrorSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Res != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/forget-password"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/forget-password"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIForgetPassword(ctx, operations.PostAPIForgetPasswordRequestBody{\n        Email: \"Preston55@gmail.com\",\n    }, operations.PostAPIForgetPasswordSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/get-access-token"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/get-access-token"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIGetAccessToken(ctx, operations.PostAPIGetAccessTokenRequestBody{\n        ProviderID: \"<id>\",\n    }, operations.PostAPIGetAccessTokenSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/get-session"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/get-session"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIGetSession(ctx, operations.GetAPIGetSessionSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/link-social"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/link-social"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPILinkSocial(ctx, operations.PostAPILinkSocialRequestBody{\n        Provider: \"<value>\",\n    }, operations.PostAPILinkSocialSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/list-accounts"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/list-accounts"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIListAccounts(ctx, operations.GetAPIListAccountsSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.ResponseBodies != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/list-sessions"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/list-sessions"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIListSessions(ctx, operations.GetAPIListSessionsSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Sessions != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/ok"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/ok"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIOk(ctx, operations.GetAPIOkSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/refresh-token"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/refresh-token"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIRefreshToken(ctx, operations.PostAPIRefreshTokenRequestBody{\n        ProviderID: \"<id>\",\n    }, operations.PostAPIRefreshTokenSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/request-password-reset"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/request-password-reset"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIRequestPasswordReset(ctx, operations.PostAPIRequestPasswordResetRequestBody{\n        Email: \"Zander_Hirthe88@gmail.com\",\n    }, operations.PostAPIRequestPasswordResetSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/reset-password"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/reset-password"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIResetPassword(ctx, operations.PostAPIResetPasswordRequestBody{\n        NewPassword: \"<value>\",\n    }, operations.PostAPIResetPasswordSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/reset-password/{token}"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/reset-password/{token}"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIResetPasswordToken(ctx, operations.GetAPIResetPasswordTokenSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, \"<value>\", nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/revoke-other-sessions"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/revoke-other-sessions"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIRevokeOtherSessions(ctx, operations.PostAPIRevokeOtherSessionsSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/revoke-session"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/revoke-session"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIRevokeSession(ctx, operations.PostAPIRevokeSessionSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/revoke-sessions"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/revoke-sessions"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIRevokeSessions(ctx, operations.PostAPIRevokeSessionsSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/send-verification-email"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/send-verification-email"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPISendVerificationEmail(ctx, operations.PostAPISendVerificationEmailSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, &operations.PostAPISendVerificationEmailRequestBody{\n        Email: \"user@example.com\",\n        CallbackURL: betterauthgo.String(\"https://example.com/callback\"),\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/sign-in/email"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/sign-in/email"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPISignInEmail(ctx, operations.PostAPISignInEmailRequestBody{\n        Email: \"Fred68@hotmail.com\",\n        Password: \"ILE0tV24s73NrRm\",\n    }, operations.PostAPISignInEmailSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/sign-in/social"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "socialSignIn"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.SocialSignIn(ctx, operations.SocialSignInRequestBody{\n        Provider: \"<value>\",\n    }, operations.SocialSignInSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/sign-out"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/sign-out"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPISignOut(ctx, operations.PostAPISignOutSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/sign-up/email"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/sign-up/email"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPISignUpEmail(ctx, operations.PostAPISignUpEmailSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/unlink-account"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/unlink-account"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIUnlinkAccount(ctx, operations.PostAPIUnlinkAccountRequestBody{\n        ProviderID: \"<id>\",\n    }, operations.PostAPIUnlinkAccountSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    })\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/update-user"]["post"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "post_/api/update-user"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.PostAPIUpdateUser(ctx, operations.PostAPIUpdateUserSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
+  - target: $["paths"]["/api/verify-email"]["get"]
+    update:
+      "x-codeSamples":
+        - "lang": "go"
+          "label": "get_/api/verify-email"
+          "source": "package main\n\nimport(\n\t\"context\"\n\tbetterauthgo \"better-auth-go\"\n\t\"better-auth-go/pkg/models/operations\"\n\t\"log\"\n)\n\nfunc main() {\n    ctx := context.Background()\n\n    s := betterauthgo.New()\n\n    res, err := s.Default.GetAPIVerifyEmail(ctx, operations.GetAPIVerifyEmailSecurity{\n        BearerAuth: \"<YOUR_BEARER_TOKEN_HERE>\",\n    }, \"<value>\", nil)\n    if err != nil {\n        log.Fatal(err)\n    }\n    if res.Object != nil {\n        // handle response\n    }\n}"
