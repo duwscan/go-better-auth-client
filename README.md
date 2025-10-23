@@ -37,10 +37,12 @@ Better Auth: API Reference for your Better Auth Instance
 <!-- Start SDK Installation [installation] -->
 ## SDK Installation
 
-To add the SDK as a dependency to your project:
+Install the Go module directly from GitHub:
 ```bash
-go get better-auth-go
+go get github.com/duwscan/go-better-auth-client@v0.1.0
 ```
+
+After installation, see [`docs/README.md`](docs/README.md) for a guided walkthrough covering client setup, authentication, retries, and error handling.
 <!-- End SDK Installation [installation] -->
 
 <!-- Start SDK Example Usage [usage] -->
